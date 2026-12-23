@@ -1,29 +1,33 @@
-Hi there, I'm Samarpita Mukherjee 👋
+# Hi there, I'm Samarpita Mukherjee 👋
 
-I am a Senior C++ Systems Engineer based in Leipzig, Germany, with 13+ years of professional experience architecting and optimizing high-throughput, low-latency software. My background spans core relational database engines (RDBMS), Electronic Design Automation (EDA) platforms, and high-speed telecom packet pipelines.
+I'm a **Senior C++ Systems Software Engineer** based in Leipzig, Germany, with 13+ years of professional experience developing and optimizing performance-critical software across database systems, telecommunications and computational software.
 
-I am passionate about modern C++, systems performance tuning, multithreaded concurrency, and low-level memory optimization. Currently, I am using this space to build and share clean, modular C++ and Python projects while expanding into MLOps and C++/Python deployment workflows.
+My work has involved **relational database internals, Linux systems programming, high-throughput network processing, multithreaded concurrency, memory management and algorithm optimization**. I enjoy investigating complex engineering problems, improving system performance and building reliable, maintainable software.
 
-🚀 Current Focus & Projects
+I'm using GitHub to share personal projects and explore modern C++, Python, systems programming and software engineering practices, with a growing focus on containerization, CI/CD and deployment workflows.
 
-Modern C++ & Python Utilities: Developing lightweight, performance-focused tools emphasizing memory safety, concurrency, and algorithmic efficiency.
+## 🚀 Current Focus
 
-Systems Performance & Profiling: Deep-diving into CPU profiling, memory diagnostics, and automated regression testing.
+- **Modern C++ & Systems Programming:** Developing modular C++ projects with an emphasis on efficient algorithms, concurrency, memory management and clean design.
+- **Performance Engineering:** Exploring profiling, benchmarking, memory diagnostics and performance optimization on Linux.
+- **Software Delivery:** Building practical experience with automated testing, Docker, CI/CD pipelines and application monitoring.
+- **C++ & Python Integration:** Exploring how Python tools and services can complement performance-critical C++ applications.
 
-MLOps & Integration: Bridging high-performance C++ production backends with Python-based machine learning pipelines.
+## 🛠️ Technical Skills
 
-🛠️ Tech Stack & Core Competencies
+**Languages:** C, C++, Python, SQL, Bash
 
-Languages: C++ (C++17 / C++20 / C++23), C, Python, SQL, Bash
+**C++ & Systems Programming:** Modern C++ (C++14/17/20), STL, Boost, RAII, templates, multithreading, synchronization, custom memory allocation and concurrency.
 
-C++ & Architecture: STL, Boost, Multithreading & Concurrency, Custom Memory Allocators, Template Metaprogramming, RAII
+**Systems & Domains:** Linux, POSIX, relational database internals, query optimization, network programming, high-throughput data processing and spatial data structures.
 
-Domain Expertise: Relational Database Internals, Spatial Data Structures, High-Throughput Networking
+**Performance & Diagnostics:** Linux perf, GDB, Valgrind, AddressSanitizer, memory diagnostics, profiling and benchmarking.
 
-Diagnostics, Build & DevOps: Linux-Perf, Valgrind, AddressSanitizer (ASAN), GDB, Google Test (GTest), CMake, GitHub Actions, Docker
+**Testing, Build & Delivery:** GoogleTest, CMake, Git, GitHub Actions, Jenkins, Docker and CI/CD fundamentals.
 
-📬 Connect With Me
+**Additional Learning:** Kubernetes, Prometheus, Grafana and Python-based deployment workflows.
 
-LinkedIn: linkedin.com/in/mukherjeesamarpita
+## 📬 Connect With Me
 
-Email: samarpita.mukherjee14@gmail.com
+- **LinkedIn:** [linkedin.com/in/mukherjeesamarpita](https://linkedin.com/in/mukherjeesamarpita)
+- **Email:** [samarpita.mukherjee14@gmail.com](mailto:samarpita.mukherjee14@gmail.com)
